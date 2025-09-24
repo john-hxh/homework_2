@@ -1,0 +1,38 @@
+{
+	"BUILD_DIR" : "D:/Qt/qt-pro/sampl2_4/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/sampl2_4_autogen",
+	"CMAKE_BINARY_DIR" : "D:/Qt/qt-pro/sampl2_4/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "D:/Qt/qt-pro/sampl2_4/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "D:/Qt/qt-pro/sampl2_4",
+	"CMAKE_SOURCE_DIR" : "D:/Qt/qt-pro/sampl2_4",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Ninja",
+	"INCLUDE_DIR" : "D:/Qt/qt-pro/sampl2_4/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/sampl2_4_autogen/include",
+	"INPUTS" : 
+	[
+		"D:/Qt/qt-pro/sampl2_4/images/WORDUNDR.BMP",
+		"D:/Qt/qt-pro/sampl2_4/images/new2.bmp",
+		"D:/Qt/qt-pro/sampl2_4/images/ITL.BMP",
+		"D:/Qt/qt-pro/sampl2_4/images/open3.bmp",
+		"D:/Qt/qt-pro/sampl2_4/images/BLD.BMP",
+		"D:/Qt/qt-pro/sampl2_4/images/cut.bmp",
+		"D:/Qt/qt-pro/sampl2_4/images/430.bmp",
+		"D:/Qt/qt-pro/sampl2_4/images/DBLUNDR.BMP",
+		"D:/Qt/qt-pro/sampl2_4/images/paste.bmp",
+		"D:/Qt/qt-pro/sampl2_4/images/20.ico",
+		"D:/Qt/qt-pro/sampl2_4/images/103.bmp",
+		"D:/Qt/qt-pro/sampl2_4/images/120.bmp",
+		"D:/Qt/qt-pro/sampl2_4/images/UNDRLN.BMP",
+		"D:/Qt/qt-pro/sampl2_4/images/exit.bmp"
+	],
+	"LOCK_FILE" : "D:/Qt/qt-pro/sampl2_4/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/sampl2_4_autogen.dir/AutoRcc_res_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "res" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_res.cpp",
+	"RCC_EXECUTABLE" : "D:/Qt/6.9.2/mingw_64/bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "D:/Qt/qt-pro/sampl2_4/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/sampl2_4_autogen.dir/AutoRcc_res_EWIEGA46WW_Used.txt",
+	"SOURCE" : "D:/Qt/qt-pro/sampl2_4/res.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

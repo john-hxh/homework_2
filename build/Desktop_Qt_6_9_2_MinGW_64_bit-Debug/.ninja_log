@@ -1,0 +1,22 @@
+# ninja log v6
+11	660	7803902725022735	sampl2_4_autogen/timestamp	ad6873836b0130e3
+11	660	7803902725022735	sampl2_4_autogen/mocs_compilation.cpp	ad6873836b0130e3
+11	660	7803902725022735	D:/Qt/qt-pro/sampl2_4/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/sampl2_4_autogen/timestamp	ad6873836b0130e3
+661	2946	7803902725903586	CMakeFiles/sampl2_4.dir/sampl2_4_autogen/mocs_compilation.cpp.obj	4d0912e51455a5c1
+11	660	7803902725022735	D:/Qt/qt-pro/sampl2_4/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/sampl2_4_autogen/mocs_compilation.cpp	ad6873836b0130e3
+687	779	7803297764431349	D:/Qt/qt-pro/sampl2_4/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/sampl2_4_autogen/EWIEGA46WW/qrc_sampl2_4.cpp	490b9b381971425c
+687	779	7803297764431349	sampl2_4_autogen/EWIEGA46WW/qrc_sampl2_4.cpp	490b9b381971425c
+812	950	7803297764884204	CMakeFiles/sampl2_4.dir/sampl2_4_autogen/EWIEGA46WW/qrc_sampl2_4.cpp.obj	e34fe2e2cea17895
+706	3316	7803345280255404	CMakeFiles/sampl2_4.dir/sampl2_4_autogen/EWIEGA46WW/qrc_res.cpp.obj	2b150baef81291a2
+667	2822	7803902725949000	CMakeFiles/sampl2_4.dir/main.cpp.obj	3e3e76af7c020f9e
+671	3160	7803902726008586	CMakeFiles/sampl2_4.dir/mainwindow.cpp.obj	563a93b31fe5234a
+3160	3401	7803902750894616	sampl2_4.exe	1f8b0897ec881eb7
+6	2254	7803345272864210	build.ninja	193d9f9f46f46c8a
+576	693	7803345280007366	sampl2_4_autogen/EWIEGA46WW/qrc_res.cpp	b1e7175edf439527
+576	693	7803345280007366	D:/Qt/qt-pro/sampl2_4/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/sampl2_4_autogen/EWIEGA46WW/qrc_res.cpp	b1e7175edf439527
+11	205	7803904190138762	sampl2_4_autogen/timestamp	ad6873836b0130e3
+11	205	7803904190138762	sampl2_4_autogen/mocs_compilation.cpp	ad6873836b0130e3
+11	205	7803904190138762	D:/Qt/qt-pro/sampl2_4/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/sampl2_4_autogen/timestamp	ad6873836b0130e3
+11	205	7803904190138762	D:/Qt/qt-pro/sampl2_4/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/sampl2_4_autogen/mocs_compilation.cpp	ad6873836b0130e3
+205	2157	7803904192083266	CMakeFiles/sampl2_4.dir/mainwindow.cpp.obj	563a93b31fe5234a
+2157	2400	7803904211596905	sampl2_4.exe	1f8b0897ec881eb7
